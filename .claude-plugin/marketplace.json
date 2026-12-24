@@ -62,15 +62,6 @@
       "category": "Testing & Performance"
     },
     {
-      "name": "memoriant-eval-sandbox-skill",
-      "version": "1.0.0",
-      "source": {
-        "source": "github",
-        "repo": "NathanMaine/memoriant-eval-sandbox-skill"
-      },
-      "category": "AI Agent Testing"
-    },
-    {
       "name": "memoriant-llm-gateway-skill",
       "version": "1.0.0",
       "source": {
@@ -78,15 +69,6 @@
         "repo": "NathanMaine/memoriant-llm-gateway-skill"
       },
       "category": "Compliance & Security"
-    },
-    {
-      "name": "memoriant-temporal-planner-skill",
-      "version": "1.0.0",
-      "source": {
-        "source": "github",
-        "repo": "NathanMaine/memoriant-temporal-planner-skill"
-      },
-      "category": "Planning & Orchestration"
     },
     {
       "name": "memoriant-governance-compiler-skill",
@@ -114,15 +96,6 @@
         "repo": "NathanMaine/memoriant-ops-bot-skill"
       },
       "category": "DevOps & Operations"
-    },
-    {
-      "name": "memoriant-mcp-data-skill",
-      "version": "1.0.0",
-      "source": {
-        "source": "github",
-        "repo": "NathanMaine/memoriant-mcp-data-skill"
-      },
-      "category": "Data & Integration"
     },
     {
       "name": "memoriant-screen-recorder",

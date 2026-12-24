@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/plugins-14-blue" alt="14 Plugins" />
-  <img src="https://img.shields.io/badge/categories-9-green" alt="9 Categories" />
+  <img src="https://img.shields.io/badge/plugins-11-blue" alt="11 Plugins" />
+  <img src="https://img.shields.io/badge/categories-8-green" alt="8 Categories" />
   <img src="https://img.shields.io/badge/platform-Claude_Code-8A2BE2" alt="Claude Code" />
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT" />
 </p>
@@ -64,12 +64,6 @@ Then install any plugin:
 | **[memoriant-perf-test-skill](https://github.com/NathanMaine/memoriant-perf-test-skill)** | `/install NathanMaine/memoriant-perf-test-skill` | Generates load test plans (steady, burst, soak) from service profiles and SLOs, with metrics interpretation and evidence logging. |
 | **[memoriant-voice-test-skill](https://github.com/NathanMaine/memoriant-voice-test-skill)** | `/install NathanMaine/memoriant-voice-test-skill` | Stress-tests voice and NLU endpoints with noise injection, intent classification, and robustness reporting. |
 
-### AI Agent Testing
-
-| Plugin | Install | What It Does |
-|--------|---------|-------------|
-| **[memoriant-eval-sandbox-skill](https://github.com/NathanMaine/memoriant-eval-sandbox-skill)** | `/install NathanMaine/memoriant-eval-sandbox-skill` | Holdout scenario evaluation for AI agents. Doer/Judge/Adversary/Observer roles with probabilistic satisfaction scoring and tamper-proof audit trails. |
-
 ### Compliance & Security
 
 | Plugin | Install | What It Does |
@@ -77,23 +71,11 @@ Then install any plugin:
 | **[memoriant-llm-gateway-skill](https://github.com/NathanMaine/memoriant-llm-gateway-skill)** | `/install NathanMaine/memoriant-llm-gateway-skill` | Compliance-first LLM gateway with policy-as-code enforcement, tamper-evident audit trails, and compliance evidence export for regulated industries. |
 | **[memoriant-governance-compiler-skill](https://github.com/NathanMaine/memoriant-governance-compiler-skill)** | `/install NathanMaine/memoriant-governance-compiler-skill` | Compiles governance policy Markdown into directed acyclic graphs for deterministic, auditable policy evaluation. |
 
-### Planning & Orchestration
-
-| Plugin | Install | What It Does |
-|--------|---------|-------------|
-| **[memoriant-temporal-planner-skill](https://github.com/NathanMaine/memoriant-temporal-planner-skill)** | `/install NathanMaine/memoriant-temporal-planner-skill` | Dependency-ordered task planning and execution with temporal constraint resolution for complex multi-step workflows. |
-
 ### DevOps & Operations
 
 | Plugin | Install | What It Does |
 |--------|---------|-------------|
 | **[memoriant-ops-bot-skill](https://github.com/NathanMaine/memoriant-ops-bot-skill)** | `/install NathanMaine/memoriant-ops-bot-skill` | Multi-provider AI agent remote control. Manage Claude Code, Codex CLI, and Gemini CLI agents from Telegram or Matrix. |
-
-### Data & Integration
-
-| Plugin | Install | What It Does |
-|--------|---------|-------------|
-| **[memoriant-mcp-data-skill](https://github.com/NathanMaine/memoriant-mcp-data-skill)** | `/install NathanMaine/memoriant-mcp-data-skill` | MCP server for conversational data access to CRM systems, ticket trackers, and databases via natural language queries. |
 
 ---
 
