@@ -7,7 +7,7 @@ Thank you for your interest in adding a plugin to the Memoriant Marketplace.
 All plugins listed in this marketplace must meet the following criteria:
 
 1. **Hosted on GitHub** — the plugin must be in a public GitHub repository.
-2. **Claude Code compatible** — the repo must include a `.claude/` directory with at least one skill (`.md` file in `.claude/skills/`) or command (`.md` file in `.claude/commands/`).
+2. **Claude Code compatible** — the repo must include `.claude-plugin/plugin.json` and at least one skill (`skills/<skill-name>/SKILL.md`), command (`.md` file in `commands/`) or agent (`.md` file in `agents/`).
 3. **Versioned** — the repo must have at least one tagged release following semver (e.g., `v1.0.0`).
 4. **MIT or Apache 2.0 licensed** — only open-source licenses are accepted.
 5. **Documented** — a clear README explaining what the plugin does, how to install it, and example usage.
@@ -21,7 +21,10 @@ All plugins listed in this marketplace must meet the following criteria:
 {
   "name": "your-plugin-name",
   "version": "1.0.0",
-  "source": "github:YourGitHubUsername/your-plugin-repo",
+  "source": {
+    "source": "github",
+    "repo": "YourGitHubUsername/your-plugin-repo"
+  },
   "category": "One of the categories below"
 }
 ```
