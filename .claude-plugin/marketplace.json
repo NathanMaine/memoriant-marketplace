@@ -1,87 +1,136 @@
 {
+  "name": "memoriant-marketplace",
+  "owner": {
+    "name": "Nathan Maine"
+  },
+  "metadata": {
+    "description": "Curated Claude Code plugins for patent workflow, code quality, architecture, compliance, and developer experience."
+  },
   "plugins": [
     {
       "name": "memoriant-patent-skills",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-patent-skills",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-patent-skills"
+      },
       "category": "Legal & IP"
     },
     {
       "name": "memoriant-test-coverage-skill",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-test-coverage-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-test-coverage-skill"
+      },
       "category": "Code Quality"
     },
     {
       "name": "memoriant-architecture-review-skill",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-architecture-review-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-architecture-review-skill"
+      },
       "category": "Architecture"
     },
     {
       "name": "memoriant-docforce-skill",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-docforce-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-docforce-skill"
+      },
       "category": "Documentation"
     },
     {
       "name": "memoriant-env-bootstrap-skill",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-env-bootstrap-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-env-bootstrap-skill"
+      },
       "category": "Developer Experience"
     },
     {
       "name": "memoriant-perf-test-skill",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-perf-test-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-perf-test-skill"
+      },
       "category": "Testing & Performance"
     },
     {
       "name": "memoriant-eval-sandbox-skill",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-eval-sandbox-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-eval-sandbox-skill"
+      },
       "category": "AI Agent Testing"
     },
     {
       "name": "memoriant-llm-gateway-skill",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-llm-gateway-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-llm-gateway-skill"
+      },
       "category": "Compliance & Security"
     },
     {
       "name": "memoriant-temporal-planner-skill",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-temporal-planner-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-temporal-planner-skill"
+      },
       "category": "Planning & Orchestration"
     },
     {
       "name": "memoriant-governance-compiler-skill",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-governance-compiler-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-governance-compiler-skill"
+      },
       "category": "Compliance & Security"
     },
     {
       "name": "memoriant-voice-test-skill",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-voice-test-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-voice-test-skill"
+      },
       "category": "Testing & Performance"
     },
     {
       "name": "memoriant-ops-bot-skill",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-ops-bot-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-ops-bot-skill"
+      },
       "category": "DevOps & Operations"
     },
     {
       "name": "memoriant-mcp-data-skill",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-mcp-data-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-mcp-data-skill"
+      },
       "category": "Data & Integration"
     },
     {
       "name": "memoriant-screen-recorder",
       "version": "1.0.0",
-      "source": "github:NathanMaine/memoriant-screen-recorder-skill",
+      "source": {
+        "source": "github",
+        "repo": "NathanMaine/memoriant-screen-recorder-skill"
+      },
       "category": "Developer Experience"
     }
   ]
