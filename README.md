@@ -10,6 +10,24 @@
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT" />
 </p>
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- Scripts and manifest files parse.
+
+**Not checked**
+
+- Nothing was run.
+<!-- current-status:end -->
+
 ## Add This Marketplace
 
 ```bash
