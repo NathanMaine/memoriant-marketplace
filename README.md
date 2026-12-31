@@ -13,19 +13,20 @@
 <!-- current-status:start -->
 ## Current status
 
-Last update applied: 2026-12-27.
+Last update applied: 2026-12-30.
 
 **Changed in this update**
 
-- Updated `.gitignore`.
+- Added help for installs that fail with `Host key verification failed`.
+- Corrected the description of the voice test plugin.
 
 **Checked**
 
-- Scripts and manifest files parse.
+- The voice test plugin installs over HTTPS.
 
 **Not checked**
 
-- Nothing was run.
+- The other plugins.
 <!-- current-status:end -->
 
 ## Add This Marketplace
@@ -41,6 +42,16 @@ Then install any plugin:
 ```
 
 ---
+
+### If an install fails with `Host key verification failed`
+
+Claude Code may fetch a plugin over SSH. Either set up SSH for GitHub, or tell git to use HTTPS:
+
+```bash
+git config --global url."https://github.com/".insteadOf git@github.com:
+```
+
+This applies to all your GitHub SSH addresses, including pushes.
 
 ## Plugins by Category
 
@@ -80,7 +91,7 @@ Then install any plugin:
 | Plugin | Install | What It Does |
 |--------|---------|-------------|
 | **[memoriant-perf-test-skill](https://github.com/NathanMaine/memoriant-perf-test-skill)** | `/plugin install memoriant-perf-test-skill@memoriant-marketplace` | Generates load test plans (steady, burst, soak) from service profiles and SLOs, with metrics interpretation and evidence logging. |
-| **[memoriant-voice-test-skill](https://github.com/NathanMaine/memoriant-voice-test-skill)** | `/plugin install memoriant-voice-test-skill@memoriant-marketplace` | Stress-tests voice and NLU endpoints with noise injection, intent classification, and robustness reporting. |
+| **[memoriant-voice-test-skill](https://github.com/NathanMaine/memoriant-voice-test-skill)** | `/plugin install memoriant-voice-test-skill@memoriant-marketplace` | Tests voice and NLU intent test sets with noise injection, pass/fail reports and robustness scoring. Does not call your own endpoint yet. |
 
 ### Compliance & Security
 
